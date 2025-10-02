@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HBO ICT\\Semester 6\\Persoonlijk Project\\Code\\The-Slap-post-service\\postService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A48A63F-3AD3-4DF8-B265-72457BE9D28D}|postService.csproj|d:\\hbo ict\\semester 6\\persoonlijk project\\code\\the-slap-post-service\\postservice\\postservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7A48A63F-3AD3-4DF8-B265-72457BE9D28D}|postService.csproj|solutionrelative:postservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A48A63F-3AD3-4DF8-B265-72457BE9D28D}|postService.csproj|d:\\hbo ict\\semester 6\\persoonlijk project\\code\\the-slap-post-service\\postservice\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A48A63F-3AD3-4DF8-B265-72457BE9D28D}|postService.csproj|solutionrelative:controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A48A63F-3AD3-4DF8-B265-72457BE9D28D}|postService.csproj|d:\\hbo ict\\semester 6\\persoonlijk project\\code\\the-slap-post-service\\postservice\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A48A63F-3AD3-4DF8-B265-72457BE9D28D}|postService.csproj|solutionrelative:models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A48A63F-3AD3-4DF8-B265-72457BE9D28D}|postService.csproj|d:\\hbo ict\\semester 6\\persoonlijk project\\code\\the-slap-post-service\\postservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A48A63F-3AD3-4DF8-B265-72457BE9D28D}|postService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "postService",
+              "DocumentMoniker": "D:\\HBO ICT\\Semester 6\\Persoonlijk Project\\Code\\The-Slap-post-service\\postService\\postService.csproj",
+              "RelativeDocumentMoniker": "postService.csproj",
+              "ToolTip": "D:\\HBO ICT\\Semester 6\\Persoonlijk Project\\Code\\The-Slap-post-service\\postService\\postService.csproj",
+              "RelativeToolTip": "postService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-17T09:15:19.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Post.cs",
+              "DocumentMoniker": "D:\\HBO ICT\\Semester 6\\Persoonlijk Project\\Code\\The-Slap-post-service\\postService\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "Models\\Post.cs",
+              "ToolTip": "D:\\HBO ICT\\Semester 6\\Persoonlijk Project\\Code\\The-Slap-post-service\\postService\\Models\\Post.cs",
+              "RelativeToolTip": "Models\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T18:00:19.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "D:\\HBO ICT\\Semester 6\\Persoonlijk Project\\Code\\The-Slap-post-service\\postService\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PostController.cs",
+              "ToolTip": "D:\\HBO ICT\\Semester 6\\Persoonlijk Project\\Code\\The-Slap-post-service\\postService\\Controllers\\PostController.cs",
+              "RelativeToolTip": "Controllers\\PostController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAcwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T16:29:41.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\HBO ICT\\Semester 6\\Persoonlijk Project\\Code\\The-Slap-post-service\\postService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\HBO ICT\\Semester 6\\Persoonlijk Project\\Code\\The-Slap-post-service\\postService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAIBJwAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-29T16:28:32.74Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
